@@ -23,7 +23,9 @@ https://github.com/pythonnet/pythonnet/tree/develop
 9. Check stackoverflow, mailing list archive, and past github issues:
 
 http://stackoverflow.com/questions/tagged/python.net
-https://mail.python.org/pipermail/pythondotnet/
+
+https://mail.python.org/pipermail/pythondotnet
+
 https://github.com/pythonnet/pythonnet/issues
 
 
