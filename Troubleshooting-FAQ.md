@@ -12,5 +12,11 @@ https://github.com/pythonnet/pythonnet/tree/develop
 
 4. No left-over pythonnet assemblies in CPython folders (Python.Runtime.DLL,clr.pyd).
 
-5. All tests are passing locally.
+5. Make sure that all 3 WinForms demos are running fine (`helloform.py, splitter.py, wordpad.py`).
+
+6. Make sure all Python tests are passing locally `python pythonnet\src\tests\runtests.py`.
+
+7. Report wrong result or exception and traceback.
+
+8. Report minimal reproducible exception or wrong result.
 
