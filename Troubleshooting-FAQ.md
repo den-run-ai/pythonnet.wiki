@@ -16,11 +16,15 @@ https://github.com/pythonnet/pythonnet/tree/develop
 
 6. Make sure all Python tests are passing locally `python pythonnet\src\tests\runtests.py`.
 
-7. Report wrong result or exception and traceback.
+7. Read this tutorial:
 
-8. Report minimal reproducible exception or wrong result.
+https://pythonnet.github.io/readme.html
 
-9. Check stackoverflow, mailing list archive, and past github issues:
+8. Report wrong result or exception and traceback.
+
+9. Report minimal reproducible exception or wrong result.
+
+10. Check stackoverflow, mailing list archive, and past github issues:
 
 http://stackoverflow.com/questions/tagged/python.net
 
