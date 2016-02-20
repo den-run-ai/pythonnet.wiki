@@ -10,7 +10,7 @@ https://github.com/pythonnet/pythonnet/tree/develop
 
 * .NET 4.0+ is installed.
 
-* No left-over pythonnet assemblies in CPython folders (Python.Runtime.DLL,clr.pyd).
+* No left-over pythonnet assemblies in CPython folders or in GAC for CLR 2/4 (Python.Runtime.DLL,clr.pyd).
 
 * Make sure that all 3 WinForms demos are running fine (`helloform.py, splitter.py, wordpad.py`).
 
