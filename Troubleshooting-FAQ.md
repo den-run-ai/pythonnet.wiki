@@ -24,6 +24,8 @@ https://pythonnet.github.io/readme.html
 
 * Report minimal reproducible exception or wrong result.
 
+* When using .NET DLLs from pythonnet, analyze assembly binding errors using Fuslogvw.exe.
+
 * Check stackoverflow, mailing list archive, and past github issues:
 
 http://stackoverflow.com/questions/tagged/python.net
