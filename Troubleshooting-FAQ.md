@@ -2,7 +2,7 @@ Welcome to the pythonnet troubleshooting wiki on Windows!
 
 If you get errors first things to check:
 
-* Latest pythonnet is installed from PYPI wheels or built from default develop branch on github:
+* Latest pythonnet is installed from PYPI wheels or built from default develop branch on github with UCS2, corresponding correct architecture and python version flag:
 
 https://github.com/pythonnet/pythonnet/tree/develop
 
