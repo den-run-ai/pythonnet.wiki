@@ -4,7 +4,7 @@ If you get errors first things to check:
 
 * Latest pythonnet is installed
 
-** From PYPI: pip install pythonnet [--pre] 
+** From PYPI: `pip install pythonnet [--pre]`
 
 ** Built from default develop branch on github:
 
