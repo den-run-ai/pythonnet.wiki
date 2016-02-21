@@ -10,11 +10,13 @@ If you get errors first things to check:
 
 https://github.com/pythonnet/pythonnet/tree/develop
 
-*** in Visual Studio with UCS2, x86 or x64 and python version flag.
+Note that you need to have pip, six, wheel, setuptools installed. Also Windows SDK or Visual Studio (at least free version) need to be installed, since build process locates and uses `msbuild.exe` and `mt.exe`.
+
+*** 1. Build in Visual Studio with UCS2, x86 or x64 and python version flag.
 
 Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\`
 
-*** using cmd: `python.exe ./pythonnet/setup.py bdist_wheel`
+*** 2. Build using cmd: `python.exe ./pythonnet/setup.py bdist_wheel`
 
 And install this wheel using cmd: `pip install ./pythonnet/dist/*.whl`
 
@@ -28,7 +30,7 @@ Where ./ is location of extracted source code and *.whl is name of wheel in dist
 
 * Make sure that all 3 WinForms demos are running fine (`helloform.py, splitter.py, wordpad.py`).
 
-* Make sure all Python tests are passing locally `python pythonnet\src\tests\runtests.py`.
+* Make sure all Python tests are passing locally `python pythonnet\src\tests\runtests.py`. Note that Python.Test.dll needs to be copied to `PYTHONFOLDER\Lib\site-packages\`. You can also run NUnit tests for embedding CPython in .NET using Python.EmbeddingTest.dll.
 
 * Read this tutorial:
 
