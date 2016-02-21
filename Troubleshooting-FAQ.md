@@ -2,9 +2,23 @@ Welcome to the pythonnet troubleshooting wiki on Windows!
 
 If you get errors first things to check:
 
-* Latest pythonnet is installed from PYPI wheels or built from default develop branch on github with UCS2, corresponding correct architecture and python version flag:
+* Latest pythonnet is installed
+
+** From PYPI: pip install pythonnet [--pre] 
+
+** Built from default develop branch on github:
 
 https://github.com/pythonnet/pythonnet/tree/develop
+
+*** in Visual Studio with UCS2, x86 or x64 and python version flag.
+
+Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\`
+
+*** using cmd: `python.exe ./pythonnet/setup.py bdist_wheel`
+
+And install this wheel using cmd: `pip install ./pythonnet/dist/*.whl`
+
+Where ./ is location of extracted source code and *.whl is name of wheel in dist directory, that depends on python version.
 
 * CPython 2.7-3.4 (3.5 is pending merge) installed and is reachable by PATH, PYTHONPATH, PYTHONHOME.
 
