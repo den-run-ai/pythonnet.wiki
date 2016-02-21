@@ -30,6 +30,8 @@ Where ./ is location of extracted source code and *.whl is name of wheel in dist
 
 * Make sure that all 3 WinForms demos are running fine (`helloform.py, splitter.py, wordpad.py`).
 
+* Make sure that nPython.exe starts up without crashes or exceptions.
+
 * Make sure all Python tests are passing locally `python pythonnet\src\tests\runtests.py`. Note that Python.Test.dll needs to be copied to `PYTHONFOLDER\Lib\site-packages\`. You can also run NUnit tests for embedding CPython in .NET using Python.EmbeddingTest.dll.
 
 * Read this tutorial:
