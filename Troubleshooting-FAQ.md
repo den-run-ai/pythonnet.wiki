@@ -1,12 +1,12 @@
 Welcome to the pythonnet troubleshooting wiki on Windows!
 
-If you get errors first things to check:
+If you get errors first things to check
 
 # Latest pythonnet is installed
 
-Pythonnet consists of 2 DLLs: clr.pyd and Python.Runtime.dll, first DLL is used to embed .NET in CPython with `import clr` statement (similar to Ironpython) and second DLL is used to embed CPython in .NET.
+Pythonnet consists of 2 DLLs: clr.pyd and Python.Runtime.dll, first DLL is used to embed .NET in CPython with `import clr` statement and second DLL is used to embed CPython in .NET.
 
-## From PYPI:
+## From PYPI
 
 `pip install pythonnet [--pre]`
 
@@ -22,11 +22,13 @@ The correct set of compilation symbols are selected with UCS2 (UCS4 for Mono), x
 
 Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\` or include their location path to search paths at runtime or with environment variables.
 
-### 2. Build using cmd
+### 2. Build and install from command-line
 
 `python.exe ./pythonnet/setup.py bdist_wheel`
 
-And install this wheel using cmd: `pip install ./pythonnet/dist/*.whl`
+And install this wheel: 
+
+`pip install ./pythonnet/dist/*.whl`
 
 Where `./` is location of extracted source code and `*.whl` is name of wheel in dist directory, that depends on Python version.
 
@@ -44,11 +46,19 @@ No left-over pythonnet assemblies in CPython folders or in GAC for CLR 2/4.
 
 # 3 WinForms demos
 
-Make sure that all 3 WinForms demos are showing without errors (`helloform.py, splitter.py, wordpad.py`).
+Make sure that all 3 WinForms demos are showing without errors:
+* `helloform.py`
+* `splitter.py`
+* `wordpad.py`
 
 # Tests passing
 
-Make sure that all Python tests are passing locally by running this command `python pythonnet\src\tests\runtests.py`. Note that Python.Test.dll needs to be copied to `PYTHONFOLDER\Lib\site-packages\`. You can also run `NUnit` tests for embedding CPython in .NET using `Python.EmbeddingTest.dll`.
+Make sure that all Python tests are passing locally by running this command 
+`python pythonnet\src\tests\runtests.py`. 
+
+Note that Python.Test.dll needs to be copied to `PYTHONFOLDER\Lib\site-packages\`. 
+
+You can also run `NUnit` tests for embedding CPython in .NET using `Python.EmbeddingTest.dll`.
 
 # Read the tutorial
 
