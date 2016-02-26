@@ -4,6 +4,8 @@ If you get errors first things to check:
 
 * Latest pythonnet is installed
 
+Pythonnet consists of 2 DLLs: clr.pyd and Python.Runtime.dll, first DLL is used to embed .NET in CPython with `import clr` statement (similar to Ironpython) and second DLL is used to embed CPython in .NET.
+
 ** From PYPI: `pip install pythonnet [--pre]`
 
 ** Built from default develop branch on github:
