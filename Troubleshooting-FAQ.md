@@ -56,9 +56,9 @@ https://pythonnet.github.io/readme.html
 
 # Report back
 
-## Report wrong result or exception and traceback
+* Report wrong result or exception and traceback
 
-## Report minimal reproducible exception or wrong result
+* Report minimal reproducible exception or wrong result
 
 # Assembly binding errors
 
