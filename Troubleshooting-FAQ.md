@@ -6,11 +6,11 @@ If you get errors first things to check:
 
 Pythonnet consists of 2 DLLs: clr.pyd and Python.Runtime.dll, first DLL is used to embed .NET in CPython with `import clr` statement (similar to Ironpython) and second DLL is used to embed CPython in .NET.
 
-## From PYPI: 
+## From PYPI:
 
 `pip install pythonnet [--pre]`
 
-## Built from develop branch on github:
+## Built from develop branch on github
 
 https://github.com/pythonnet/pythonnet/tree/develop
 
@@ -22,7 +22,7 @@ The correct set of compilation symbols are selected with UCS2 (UCS4 for Mono), x
 
 Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\` or include their location path to search paths at runtime or with environment variables.
 
-### 2. Build using cmd: 
+### 2. Build using cmd
 
 `python.exe ./pythonnet/setup.py bdist_wheel`
 
