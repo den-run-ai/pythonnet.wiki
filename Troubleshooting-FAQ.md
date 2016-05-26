@@ -24,13 +24,15 @@ Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\` or incl
 
 ### 2. Build and install from command-line
 
-`python.exe ./pythonnet/setup.py bdist_wheel`
+`python.exe setup.py bdist_wheel`
 
 And install this wheel: 
 
-`pip install ./pythonnet/dist/*.whl`
+`pip install dist/*.whl`
 
 Where `./` is location of extracted source code and `*.whl` is name of wheel in dist directory, that depends on Python version.
+
+Note that `pip install wheel` is requirement for building wheels. 
 
 # CPython 2.7-3.5 installed 
 
