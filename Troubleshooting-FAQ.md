@@ -34,7 +34,7 @@ And install this wheel:
 
 `pip install dist/*.whl`
 
-Where `./` is location of extracted source code and `*.whl` is name of wheel in dist directory, that depends on Python version.
+Where `*.whl` is name of wheel in dist directory, that depends on Python version.
 
 Note that `pip install wheel` is requirement for building wheels. 
 
