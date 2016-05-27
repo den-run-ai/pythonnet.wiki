@@ -10,9 +10,9 @@ Pythonnet consists of 2 DLLs: clr.pyd and Python.Runtime.dll, first DLL is used 
 
 `pip install pythonnet [--pre]`
 
-## Built from develop branch on github
+## Built from master branch on github
 
-https://github.com/pythonnet/pythonnet/tree/develop
+https://github.com/pythonnet/pythonnet/tree/master
 
 Note that you need to have pip, six, wheel, setuptools installed. Also Windows SDK or Visual Studio (at least free version) need to be installed, since build process locates and uses `msbuild.exe` and `mt.exe`.
 
@@ -20,11 +20,15 @@ Note that you need to have pip, six, wheel, setuptools installed. Also Windows S
 
 The correct set of compilation symbols are selected with UCS2 (UCS4 for Mono), x86 or x64 build of CPython and Python version flag (PYTHON27..PYTHON35).
 
-Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\` or include their location path to search paths at runtime or with environment variables.
-
+Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\` or include their location path to search paths 
 ### 2. Build and install from command-line
 
+if GIT is installed:
+`pip install git+https://github.com/pythonnet/pythonnet -U`
+
+or from local pythonnet source directory:
 `python.exe setup.py bdist_wheel`
+at runtime or with environment variables.
 
 And install this wheel: 
 
